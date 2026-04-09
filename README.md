@@ -1,6 +1,6 @@
 # Developer Learning Survey
 
-A portfolio-ready PHP + MySQL web application for collecting and analyzing data about web development learning goals, experience levels, and technologies currently being studied.
+A PHP + MySQL web application for collecting and analyzing data about web development learning goals, experience levels, and technologies currently being studied.
 
 This project began as a basic survey form and was progressively upgraded into a more complete product-style application with a secure backend, accessible user experience, protected admin area, analytics dashboard, and export capabilities.
 
